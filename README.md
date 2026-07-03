@@ -56,7 +56,7 @@ If your screenshot has any UI elements from the radar, it's best to paint over t
 
 -----
 
-**Step 10**: in **File > Export As...** save the file to a convenient location like the Desktop.
+**Step 10**: in **File > Export As...** save the heightmap image to a convenient location like the Desktop.
 
 -----
 
